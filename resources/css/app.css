@@ -1,0 +1,33 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+    --color-navy: #1E3A5F;
+    --color-navy-light: #2D4A6F;
+    --color-navy-dark: #0F2440;
+    --color-accent: #5BA4D9;
+    --color-accent-light: #7BB8E3;
+    --color-surface: #F7F9FC;
+    --color-surface-alt: #EDF1F7;
+    --color-border: #D1D9E6;
+    --color-text: #1A2332;
+    --color-text-muted: #5A6A7E;
+    --color-danger: #DC3545;
+    --color-success: #28A745;
+    --color-warning: #F59E0B;
+}
+
+/* Logo Container */
+.logo-container {
+    @apply bg-navy rounded-full p-4 inline-flex items-center justify-center;
+}
+
+.logo-container img {
+    @apply block;
+}
